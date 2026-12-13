@@ -53,7 +53,7 @@ memchr = "2"
 serde_ignored = "0.1"
 # jemalloc: the request path allocates many short-lived buffers from many threads; measured against glibc, musl and
 # mimalloc (.internal reviews), it gives the lowest CPU per request under concurrency and works in the static musl image
-tikv-jemallocator = "0.7"
+tikv-jemallocator = "0.8"
 
 [dev-dependencies]
 # the black-box suite (tests/): the binary as a process, a StackSpot stand-in on axum, plain HTTP as the clients see it
